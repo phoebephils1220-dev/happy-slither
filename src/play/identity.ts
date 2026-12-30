@@ -1,0 +1,10 @@
+export const GAME_NAME = "Happy Slither";
+export const TAGLINE = "Follow the fruit trail through the botany plot.";
+export const PLACE = "Botany garden · Plot 7";
+export const HOW = ["Swipe, tap beside the head, or use the arrow keys to steer.","Eat the fruit to grow. Bites within a few seconds of each other build a combo. Golden fruit is worth five.","The plot edges wrap around. Hedges sprout as you grow; running into one or into yourself ends the round."];
+export const SUBJECT = "Garden berries";
+export const SUBJECT_LABEL = "Fruit to collect";
+export const GAME_ID: string = "snake";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
